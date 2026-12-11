@@ -1,32 +1,32 @@
 {
-  "version": "2026-10-28",
-  "generated_at": "2026-10-28T17:15:47Z",
+  "version": "2026-12-11",
+  "generated_at": "2026-12-11T23:40:11Z",
   "operators": {
-    "total": 125,
+    "total": 135,
     "by_coverage": {
-      "community": 111,
+      "community": 121,
       "researched": 14
     }
   },
   "agents": {
-    "total": 226,
+    "total": 239,
     "by_coverage": {
-      "community": 160,
+      "community": 173,
       "researched": 66
     },
     "by_purpose": {
       "ads": 6,
-      "agent": 36,
-      "other": 58,
+      "agent": 39,
+      "other": 59,
       "preview": 5,
-      "search": 36,
-      "training": 45,
-      "user_fetch": 40
+      "search": 40,
+      "training": 47,
+      "user_fetch": 43
     },
     "by_robots_policy": {
-      "honors": 76,
-      "may_ignore": 27,
-      "unstated": 123
+      "honors": 82,
+      "may_ignore": 28,
+      "unstated": 129
     },
     "search_engines": 5,
     "signing": 4
@@ -34,14 +34,14 @@
   "signing": {
     "live": 5,
     "none_found": 8,
-    "not_probed": 111,
+    "not_probed": 121,
     "reported": 1
   },
   "keys": 14,
   "ip_lists": {
     "total": 23,
     "fetched": 23,
-    "prefixes": 7645
+    "prefixes": 9137
   },
   "reverse_dns_rules": 4
 }
